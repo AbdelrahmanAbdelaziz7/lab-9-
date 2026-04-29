@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+</head>
+<body>
+
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+
+    <!-- BASIC FIELDS -->
+    <input type="text" id="fullname" placeholder="Full Name"><br><br>
+
+    <input type="email" id="email" placeholder="Email (@e-uvt.ro only)"><br><br>
+
+    <input type="text" id="phone" placeholder="Phone (optional)"><br><br>
+
+    <select id="subject">
+        <option value="">Select Subject</option>
+        <option value="info">Info</option>
+        <option value="support">Support</option>
+        <option value="other">Other</option>
+    </select><br><br>
+
+    <textarea id="message" placeholder="Your message"></textarea><br><br>
+
+    <!-- RADIO BUTTONS -->
+    <p>Do you agree?</p>
+    <input type="radio" name="question" value="yes"> Yes
+    <input type="radio" name="question" value="no"> No
+
+    <br><br>
+
+    <!-- NEW REQUIRED FIELDS -->
+    <input type="date" id="dob"><br><br>
+
+    <input type="number" id="age" placeholder="Age"><br><br>
+
+    <input type="url" id="website" placeholder="Website (must start with https://)"><br><br>
+
+    <input type="file" id="fileUpload"><br><br>
+
+    <input type="color" id="favColor"><br><br>
+
+    <!-- SUBMIT -->
+    <button type="submit">Submit</button>
+
+</form>
+
+<!-- LINK TO JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
